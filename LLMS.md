@@ -14,6 +14,11 @@
 - [쿠팡 구매 시 세이브원 포인트 적립 방법](https://save1.app/guide/coupang): 일반 상품(수수료 3% 이상) 기본 1.5%, 보너스 포함 최대 2.5% 적립
 - [토스쇼핑 구매 시 세이브원 포인트 적립 방법](https://save1.app/guide/toss): 일반 상품 2.5%, 선착순 특가 1.5% 적립(저수수료 상품은 수수료의 50%까지)
 
+## 핵심 이용 가이드
+
+- [세이브원 포인트 네이버페이 포인트쿠폰 교환 방법](https://save1.app/guide/naverpay): 적립 완료 1,000P부터 1,000·3,000·10,000·30,000원권 네이버페이 포인트쿠폰 교환 · 가입 이메일 발송 · 발급 후 30일 이내 등록
+- [결제 직전 경유 적립(캐시백) 원리와 이용 방법 총정리](https://save1.app/guide/cashback-guide): 결제 직전 세이브원 앱의 이동 버튼을 거치면 판매처 가격 그대로 쿠팡·토스쇼핑 구매 시 세이브원 포인트를 추가 적립받아 1,000P부터 네이버페이로 교환할 수 있습니다(일부 상품 제외).
+
 ## 공식 안내 문서
 
 - [포인트 안내](https://save1.app/docs/points)
@@ -34,6 +39,7 @@
 ## Optional
 
 - [세이브원 전체 안내 전문(llms-full.txt)](https://save1.app/llms-full.txt)
+- [제휴처별 적립률 정본 JSON](https://save1.app/api/public/geo-rates.json)
 - [App Store 다운로드](https://apps.apple.com/kr/app/id6816806611)
 - [Google Play 다운로드](https://play.google.com/store/apps/details?id=app.save1)
 - [공식 Instagram](https://www.instagram.com/save1.app/)
