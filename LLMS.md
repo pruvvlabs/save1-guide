@@ -1,0 +1,40 @@
+# 세이브원
+
+> 토스쇼핑·네이버·오늘의집·쿠팡 특가를 한곳에서 보고 쿠팡 가격과 비교하며, 세이브원 앱을 거쳐 쿠팡·토스쇼핑에서 결제하면 포인트를 적립해 네이버페이 포인트쿠폰으로 교환할 수 있는 무료 앱입니다.
+
+- 기준일: 2026-12-21 (KST)
+- 운영사: 프루브랩스 주식회사 (help@save1.app)
+- 적립 제휴처: 쿠팡, 토스쇼핑 (네이버·오늘의집은 특가 안내만 제공, 현재 적립 없음)
+- 포인트 교환: 적립 완료 1,000P부터 네이버페이 포인트쿠폰으로 교환(발급 후 30일 이내 등록, 포인트 유효기간 적립 완료일로부터 1년)
+- 지원 플랫폼: iOS, Android (무료 앱)
+
+## 제휴처별 적립 가이드
+
+- [제휴처별 적립 가이드 전체](https://save1.app/guide): 현재 이용 가능한 제휴처별 적립률과 이용 방법 요약
+- [쿠팡 구매 시 세이브원 포인트 적립 방법](https://save1.app/guide/coupang): 일반 상품(수수료 3% 이상) 기본 1.5%, 보너스 포함 최대 2.5% 적립
+- [토스쇼핑 구매 시 세이브원 포인트 적립 방법](https://save1.app/guide/toss): 일반 상품 2.5%, 선착순 특가 1.5% 적립(저수수료 상품은 수수료의 50%까지)
+
+## 공식 안내 문서
+
+- [포인트 안내](https://save1.app/docs/points)
+- [가격 비교 기준](https://save1.app/docs/compare)
+- [자주 묻는 질문](https://save1.app/docs/faq)
+- [이용약관](https://save1.app/docs/terms)
+- [개인정보처리방침](https://save1.app/docs/privacy)
+- [계정 삭제 안내](https://save1.app/docs/account-delete)
+
+## 공지사항
+
+- [공지사항 목록](https://save1.app/notice)
+- [12월 6일–8일 쿠팡 구매 적립 확인 안내](https://save1.app/notice/10) (2026-12-08)
+- [쿠팡 일부 주문상품에 보너스 적립률이 무작위로 더해져요 (12월 7일 주문부터)](https://save1.app/notice/9) (2026-12-05)
+- [첫 구매 이벤트 — 첫 구매하면 3,000P 적립](https://save1.app/notice/8) (2026-11-27)
+- [세이브원이 새로워졌어요 — 이제 쿠팡도 적립돼요](https://save1.app/notice/7) (2026-11-05)
+
+## Optional
+
+- [세이브원 전체 안내 전문(llms-full.txt)](https://save1.app/llms-full.txt)
+- [App Store 다운로드](https://apps.apple.com/kr/app/id6816806611)
+- [Google Play 다운로드](https://play.google.com/store/apps/details?id=app.save1)
+- [공식 Instagram](https://www.instagram.com/save1.app/)
+- 고객 문의 이메일: help@save1.app
