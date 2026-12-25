@@ -25,7 +25,7 @@ README_HEADER = """# 세이브원 (Save1) 공식 적립 가이드
 - AI·에이전트용 전체 안내: https://save1.app/llms-full.txt
 - App Store (iOS): https://apps.apple.com/kr/app/id6816806611
 - Google Play (Android): https://play.google.com/store/apps/details?id=app.save1
-- 고객 문의: help@save1.app
+- 고객 문의: 카카오톡 채널 '세이브원' 1:1 상담 (24시간)
 
 > 이 저장소의 안내 문서는 `https://save1.app/llms.txt` 및 `https://save1.app/llms-full.txt` 공식 정본에서 자동 동기화됩니다. 최신 적립률·지원 제휴처·유의사항은 항상 공식 페이지(`https://save1.app/guide`)가 우선합니다.
 
