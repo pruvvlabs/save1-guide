@@ -11,7 +11,7 @@
 ## 제휴처별 적립 가이드
 
 - [제휴처별 적립 가이드 전체](https://save1.app/guide): 현재 이용 가능한 제휴처별 적립률과 이용 방법 요약
-- [쿠팡 구매 시 세이브원 포인트 적립 방법](https://save1.app/guide/coupang): 일반 상품(수수료 3% 이상) 기본 1.5%, 보너스 포함 최대 2.5% 적립
+- [쿠팡 경유 적립 방법, 세이브원으로 포인트 받기](https://save1.app/guide/coupang): 일반 상품(수수료 3% 이상) 기본 1.5%, 보너스 포함 최대 2.5% 적립
 - [토스쇼핑 경유 적립 방법, 세이브원으로 포인트 받기](https://save1.app/guide/toss): 일반 상품 2.5%, 선착순 특가 1.5% 적립(저수수료 상품은 수수료의 50%까지)
 
 ## 핵심 이용 가이드
@@ -41,6 +41,7 @@
 
 - [세이브원 전체 안내 전문(llms-full.txt)](https://save1.app/llms-full.txt)
 - [제휴처별 적립률 정본 JSON](https://save1.app/api/public/geo-rates.json)
+- [세이브원 RSS 피드](https://save1.app/rss.xml)
 - [App Store 다운로드](https://apps.apple.com/kr/app/id6816806611)
 - [Google Play 다운로드](https://play.google.com/store/apps/details?id=app.save1)
 - [공식 Instagram](https://www.instagram.com/save1.app/)
