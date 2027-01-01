@@ -1,6 +1,6 @@
 # 세이브원 전체 안내 (llms-full.txt)
 
-- 기준일: 2027-01-01 (KST)
+- 기준일: 2027-01-02 (KST)
 - 공식 웹사이트: https://save1.app/
 - 정본 요율 JSON: https://save1.app/api/public/geo-rates.json
 - 운영사: 프루브랩스 주식회사 · 고객 문의: 카카오톡 채널 '세이브원' 1:1 상담

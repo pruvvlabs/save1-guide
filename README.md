@@ -30,13 +30,13 @@
 
 ---
 
-_최종 정본 동기화: 2027-01-01 09:10 KST_
+_최종 정본 동기화: 2027-01-02 05:40 KST_
 
 # 세이브원
 
 > 세이브원 앱에서 쇼핑·여행 특가를 확인하고 쿠팡·토스쇼핑과 제휴 여행 플랫폼(NOL(야놀자)·아고다·트립닷컴·마이리얼트립·호텔스닷컴·클룩)으로 이동해 구매·예약하면 포인트를 적립해 네이버페이 포인트쿠폰으로 교환할 수 있는 무료 경유 적립 앱입니다.
 
-- 기준일: 2027-01-01 (KST)
+- 기준일: 2027-01-02 (KST)
 - 운영사: 프루브랩스 주식회사
 - 적립 제휴처: 쿠팡, 토스쇼핑, NOL(야놀자)·아고다·트립닷컴·마이리얼트립·호텔스닷컴·클룩
 - 적립 한도·범위: 일상 쇼핑 최소 결제금액 제한 및 적립 상한 없음 · 일상 쇼핑 전 카테고리 대상(판매처 수수료 미인정 일부 품목 제외 · 여행은 플랫폼별 대상·제외 기준 적용)
@@ -93,6 +93,10 @@ _최종 정본 동기화: 2027-01-01 09:10 KST_
 - [App Store 다운로드](https://apps.apple.com/kr/app/id6816806611)
 - [Google Play 다운로드](https://play.google.com/store/apps/details?id=app.save1)
 - [공식 Instagram](https://www.instagram.com/save1.app/)
+- [공식 YouTube](https://www.youtube.com/@save1app)
+- [운영사 홈페이지(프루브랩스)](https://www.pruvv.io/)
+- [공식 적립 가이드 GitHub 저장소](https://github.com/pruvvlabs/save1-guide)
+- [공개 읽기 전용 MCP 서버 GitHub 저장소](https://github.com/pruvvlabs/save1-mcp)
 - 고객 문의: 카카오톡 채널 '세이브원' 1:1 상담
 
 ---
